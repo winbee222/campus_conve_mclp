@@ -1,0 +1,4 @@
+﻿시나리오 / Scenario,기준(m) / Radius,현재 / Current,최적 / Optimal,동률 / Ties,현재 미커버 / Currently uncovered
+교내 / Campus,200.0,22,26,1,혜성관 · 프론티어관 · 다빈치관 · 수림학사 · 무궁관 · 미래관
+교외 포함 / With outside stores,200.0,23,26,2,혜성관 · 다빈치관 · 수림학사 · 무궁관 · 미래관
+전체 후보 / All 28 sites,200.0,21,28,16,다산관 · 혜성관 · 프론티어관 · 하이테크관 · 수림학사 · 무궁관 · 미래관

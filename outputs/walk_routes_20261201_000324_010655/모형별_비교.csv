@@ -1,0 +1,5 @@
+﻿모형 / Model,현재 / Current,최적 / Optimal,최적 배치 수 / Layouts
+직선 / Straight-line (10 sites),22,24,8
+직선 / Straight-line (28 sites),22,28,5
+도보 · 교내 / Campus walking,24,25,4
+도보 · 교외 포함 / Walking with outside stores,25,26,2

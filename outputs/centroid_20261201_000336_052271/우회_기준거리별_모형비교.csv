@@ -1,0 +1,13 @@
+﻿모형 / Model,k,기준(m) / Limit,점포 / Sites,현재 / Current,최적 / Optimal,최적 배치 수 / Ties,과대 / FP,과소 / FN
+기존 가정 / Assumed,1.3,200.0,교내 / Campus,22,26,1,10,10
+기존 가정 / Assumed,1.3,200.0,교외 포함 / With outside stores,23,26,2,10,10
+동일 끝점 k / Matched · mean,1.4215983750738217,182.8927245267135,교내 / Campus,20,24,2,8,15
+동일 끝점 k / Matched · mean,1.4215983750738217,182.8927245267135,교외 포함 / With outside stores,20,24,2,8,16
+동일 끝점 k / Matched · median,1.374771714268327,189.12230830874762,교내 / Campus,21,24,2,8,14
+동일 끝점 k / Matched · median,1.374771714268327,189.12230830874762,교외 포함 / With outside stores,21,24,2,8,15
+중심점 환산비 / Centroid ratio · mean,1.2696970403002985,204.7732583030255,교내 / Campus,23,26,1,10,8
+중심점 환산비 / Centroid ratio · mean,1.2696970403002985,204.7732583030255,교외 포함 / With outside stores,24,26,2,10,8
+중심점 환산비 / Centroid ratio · median,1.2554684815853074,207.09400818385527,교내 / Campus,24,27,2,12,8
+중심점 환산비 / Centroid ratio · median,1.2554684815853074,207.09400818385527,교외 포함 / With outside stores,25,27,3,12,8
+보행망 / Network,,260.0,교내 / Campus,24,25,4,0,0
+보행망 / Network,,260.0,교외 포함 / With outside stores,25,26,2,0,0
