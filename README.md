@@ -70,4 +70,75 @@ For example, the off-campus CU is **197.4 m** from 프론티어관 by centroid d
 - **분석을 다시 실행하려면** GitHub에서 **Code → Download ZIP**을 선택하고 압축을 푼다. Windows용 QGIS와 Jupyter가 설치된 PC에서 파일들을 같은 폴더에 둔 채 원하는 노트북을 열고 **Run All**을 누른다. 결과 CSV와 그래프는 `outputs/`에 저장된다.  
   **To reproduce the analysis**, download and extract the repository using **Code → Download ZIP**. Keep the files together, open either notebook in Jupyter on a Windows PC with QGIS Desktop installed, and select **Run All**. Generated CSV files and figures are saved under `outputs/`.
 
+
+---------------------------------------------------------------------------------------------------------
+
+# 캠퍼스 편의점 웹 지도 사용 설명서  
+Campus Store Map User Guide
+
+이 지도에서는 서울과학기술대학교의 **편의점 배치에 따라 어느 건물이 커버되는지** 비교하고, **각 건물 출입구에서 편의점까지의 최단 보행 경로**를 확인할 수 있습니다. 웹 브라우저에서 열면 되며 QGIS를 설치할 필요가 없습니다.
+
+Use this map to compare **which SeoulTech buildings are served by different store layouts** and trace **the shortest walking route from a building entrance to a store**. Open the map in a web browser. No QGIS installation is required.
+
+## 한국어
+
+### 1. 현재 배치와 최적 배치 비교하기
+
+왼쪽 **거리 기준**과 **점포 배치**를 선택하면 지도 색상과 **커버 건물 수(`○○ / 28`)**가 함께 바뀝니다.
+
+| 메뉴 | 선택 항목 | 의미 |
+|---|---|---|
+| 거리 기준 | **보행망 · 260 m** | 건물 출입구에서 선택된 편의점까지 보행로를 따라 260m 이내이면 커버 |
+| 거리 기준 | **중심점 직선 · 200 m** | 건물 중심점에서 선택된 점포의 중심점까지 직선거리 200m 이내이면 커버 |
+| 점포 배치 | **현재 교내 4곳** | 현재 운영 중인 교내 편의점 4곳의 커버 범위 |
+| 점포 배치 | **최적 교내 4곳** | 교내 후보지 10곳 중 가장 많은 건물을 커버하는 4곳의 조합. 같은 최대치를 달성한 조합은 **공동 최적 배치**에서 전환 |
+| 점포 배치 | **점포 한 곳 보기** | 선택한 점포 하나가 커버하는 건물만 표시 |
+
+**교외 편의점 2곳 포함**을 체크하면 현재 또는 최적 배치에서 교외 CU와 세븐일레븐도 이용할 수 있는 경우를 확인할 수 있습니다. **초록색 건물은 커버**, **연한 붉은색 건물은 미커버**입니다. 여러 점포가 같은 건물을 커버해도 건물 수에는 한 번만 포함됩니다.
+
+### 2. 건물에서 편의점까지 가는 길 보기
+
+1. 지도에서 **출발할 건물**을 누르거나 왼쪽 **보행 경로 출발 건물** 목록에서 건물명을 선택합니다.
+2. 선택한 배치에서 **보행거리가 가장 짧은 점포**까지의 경로가 **파란 선**으로 나타납니다. 왼쪽에서 **출입구 번호, 도착 점포, 거리(m)**를 확인합니다.
+3. 다른 점포까지의 경로가 궁금하면 왼쪽 거리 목록에서 **점포 이름**을 누릅니다. 건물에 출입구가 여러 개면 목적지에 따라 출발 출입구도 달라질 수 있습니다.
+
+**예시** — `보행망 · 260 m`와 `현재 교내 4곳`을 선택하고 **교외 편의점 2곳 포함**을 체크합니다. 출발 건물로 **프론티어관**을 선택한 뒤 점포 목록에서 **CU**를 누르면, **프론티어관 2번 출입구 → CU, 251.3m** 경로를 볼 수 있습니다.
+
+### 3. 지도 숫자와 거리표 읽기
+
+- **건물 이름 아래 숫자**는 선택된 점포 중 가장 가까운 곳까지의 **최단 보행거리**입니다. `중심점 직선 · 200 m`를 선택해도 숫자와 파란 경로는 계속 **보행거리**를 보여줍니다. 이때 **건물 색상**은 직선거리 200m를 기준으로 정해집니다.
+- 지도 아래 **28개 건물 · 점포별 최단 보행거리표**를 펼치면 행에는 건물, 열에는 선택된 점포가 표시됩니다. **각 행에서 강조된 값**이 그 건물에서 가장 가까운 점포까지의 보행거리입니다.
+- **지도 표시**에서 보행로·출입구·건물명·최단 보행거리를 켜거나 끌 수 있습니다. `＋`와 `−`로 확대·축소하고, 지도를 끌어 이동합니다. **전체 보기**를 누르면 캠퍼스 전체가 다시 보입니다.
+
+## English
+
+### 1. Compare current and optimal layouts
+
+Use **거리 기준 (Distance criterion)** and **점포 배치 (Store layout)** in the left panel. The building colors and the **number of buildings covered out of 28** update together.
+
+| Menu | Option shown on the map | What it shows |
+|---|---|---|
+| Distance criterion | **보행망 · 260 m** | A building is covered if an entrance is within a 260 m walk of a selected store. |
+| Distance criterion | **중심점 직선 · 200 m** | A building is covered if its centroid is within 200 m of a selected store’s centroid in a straight line. |
+| Store layout | **현재 교내 4곳** | Coverage provided by the four existing on-campus stores. |
+| Store layout | **최적 교내 4곳** | The four-site combination covering the most buildings among ten campus candidates. Use **공동 최적 배치** to switch between equally optimal layouts. |
+| Store layout | **점포 한 곳 보기** | Coverage provided by one selected store. |
+
+Check **교외 편의점 2곳 포함 (Include two off-campus stores)** to include CU and 7-Eleven alongside the current or optimal campus layout. **Green buildings are covered; pale red buildings are uncovered.** A building served by several stores counts once.
+
+### 2. Find a walking route
+
+1. Click a **building** on the map or select its name under **보행 경로 출발 건물 (Starting building)**.
+2. A **blue line** traces the shortest walking route to the nearest store in the selected layout. The left panel shows the **entrance number, destination, and distance in meters**.
+3. To compare routes, click another **store name** in the distance list. For buildings with several entrances, the shortest route may start at a different entrance for each destination.
+
+**Example** — Select `보행망 · 260 m` and `현재 교내 4곳`, then check **교외 편의점 2곳 포함**. Choose **프론티어관** as the starting building and click **CU** in the store list. The map shows a **251.3 m walk from Entrance 2 to CU**.
+
+### 3. Read the distances and navigate the map
+
+- The **number below each building name** is the shortest **walking distance** to any selected store. Under `중심점 직선 · 200 m`, the number and the blue route still show **walking distance**, while the **building color** reflects the 200 m straight-line criterion.
+- Expand **28개 건물 · 점포별 최단 보행거리표 (Walking distances by building and store)** below the map. Rows represent buildings and columns represent selected stores. The **highlighted value in each row** is the shortest walk from that building to a selected store.
+- Under **지도 표시 (Map layers)**, toggle walking paths, entrances, building names, or distance labels. Use `＋` and `−` to zoom, drag to pan, and select **전체 보기 (Full view)** to return to the campus overview.
+
+
 이 글은 Chat Gpt가 작성함.
