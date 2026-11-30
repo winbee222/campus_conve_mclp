@@ -69,3 +69,5 @@ For example, the off-campus CU is **197.4 m** from 프론티어관 by centroid d
   **To review the results**, open the consolidated Excel workbook. The 28×10 matrices cover campus candidates; the 28×12 matrices also include the two off-campus stores. Green 1 means covered, and red 0 means uncovered.
 - **분석을 다시 실행하려면** GitHub에서 **Code → Download ZIP**을 선택하고 압축을 푼다. Windows용 QGIS와 Jupyter가 설치된 PC에서 파일들을 같은 폴더에 둔 채 원하는 노트북을 열고 **Run All**을 누른다. 결과 CSV와 그래프는 `outputs/`에 저장된다.  
   **To reproduce the analysis**, download and extract the repository using **Code → Download ZIP**. Keep the files together, open either notebook in Jupyter on a Windows PC with QGIS Desktop installed, and select **Run All**. Generated CSV files and figures are saved under `outputs/`.
+
+이 글은 Chat Gpt가 작성함.
