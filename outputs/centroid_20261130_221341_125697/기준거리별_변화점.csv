@@ -1,0 +1,101 @@
+﻿시나리오 / Scenario,배치 / Layout,경계(m) / Breakpoint,커버 / Covered
+교내 / Campus,현재 / Current,0.0,4
+교내 / Campus,현재 / Current,62.118702689413205,5
+교내 / Campus,현재 / Current,66.08824183928797,6
+교내 / Campus,현재 / Current,68.99022455990225,7
+교내 / Campus,현재 / Current,69.71920281759364,8
+교내 / Campus,현재 / Current,72.61811470129368,9
+교내 / Campus,현재 / Current,102.3603232628803,10
+교내 / Campus,현재 / Current,106.51153700487997,11
+교내 / Campus,현재 / Current,107.57516572190667,12
+교내 / Campus,현재 / Current,111.26928016920792,13
+교내 / Campus,현재 / Current,112.51574029797803,14
+교내 / Campus,현재 / Current,128.9487426632938,15
+교내 / Campus,현재 / Current,144.41597050710544,16
+교내 / Campus,현재 / Current,153.58995263372364,17
+교내 / Campus,현재 / Current,156.609474166838,18
+교내 / Campus,현재 / Current,180.67257531108618,19
+교내 / Campus,현재 / Current,181.38014677947982,20
+교내 / Campus,현재 / Current,183.35887547680485,21
+교내 / Campus,현재 / Current,191.26404297633312,22
+교내 / Campus,현재 / Current,204.7222473992718,23
+교내 / Campus,현재 / Current,206.98459863273106,24
+교내 / Campus,현재 / Current,214.92433907192208,25
+교내 / Campus,현재 / Current,249.3221306975913,26
+교내 / Campus,현재 / Current,259.8844890399877,27
+교내 / Campus,현재 / Current,260.70487121973395,28
+교내 / Campus,최적 / Optimal,0.0,4
+교내 / Campus,최적 / Optimal,62.118702689413205,5
+교내 / Campus,최적 / Optimal,66.08824183928797,6
+교내 / Campus,최적 / Optimal,68.99022455990225,7
+교내 / Campus,최적 / Optimal,69.71920281759364,8
+교내 / Campus,최적 / Optimal,72.61811470129368,9
+교내 / Campus,최적 / Optimal,80.30071474434371,10
+교내 / Campus,최적 / Optimal,84.66820041235475,11
+교내 / Campus,최적 / Optimal,102.3603232628803,12
+교내 / Campus,최적 / Optimal,104.9475467963714,13
+교내 / Campus,최적 / Optimal,107.57516572190667,14
+교내 / Campus,최적 / Optimal,111.26928016920792,15
+교내 / Campus,최적 / Optimal,128.47303834430798,16
+교내 / Campus,최적 / Optimal,128.94362481683646,17
+교내 / Campus,최적 / Optimal,128.9487426632938,18
+교내 / Campus,최적 / Optimal,132.1604190318225,19
+교내 / Campus,최적 / Optimal,144.41597050710544,20
+교내 / Campus,최적 / Optimal,153.3186385424608,21
+교내 / Campus,최적 / Optimal,174.4362334465579,22
+교내 / Campus,최적 / Optimal,180.07141551773123,23
+교내 / Campus,최적 / Optimal,180.25847663657123,24
+교내 / Campus,최적 / Optimal,193.08275889734293,25
+교내 / Campus,최적 / Optimal,197.98285886041916,26
+교내 / Campus,최적 / Optimal,206.98459863273106,27
+교내 / Campus,최적 / Optimal,214.92433907192208,28
+교외 포함 / With outside stores,현재 / Current,0.0,4
+교외 포함 / With outside stores,현재 / Current,62.118702689413205,5
+교외 포함 / With outside stores,현재 / Current,66.08824183928797,6
+교외 포함 / With outside stores,현재 / Current,68.99022455990225,7
+교외 포함 / With outside stores,현재 / Current,69.71920281759364,8
+교외 포함 / With outside stores,현재 / Current,72.61811470129368,9
+교외 포함 / With outside stores,현재 / Current,102.3603232628803,10
+교외 포함 / With outside stores,현재 / Current,106.51153700487997,11
+교외 포함 / With outside stores,현재 / Current,107.57516572190667,12
+교외 포함 / With outside stores,현재 / Current,111.26928016920792,13
+교외 포함 / With outside stores,현재 / Current,112.51574029797803,14
+교외 포함 / With outside stores,현재 / Current,128.9487426632938,15
+교외 포함 / With outside stores,현재 / Current,144.41597050710544,16
+교외 포함 / With outside stores,현재 / Current,153.58995263372364,17
+교외 포함 / With outside stores,현재 / Current,156.609474166838,18
+교외 포함 / With outside stores,현재 / Current,180.67257531108618,19
+교외 포함 / With outside stores,현재 / Current,181.38014677947982,20
+교외 포함 / With outside stores,현재 / Current,183.35887547680485,21
+교외 포함 / With outside stores,현재 / Current,191.26404297633312,22
+교외 포함 / With outside stores,현재 / Current,197.40610732906583,23
+교외 포함 / With outside stores,현재 / Current,204.7222473992718,24
+교외 포함 / With outside stores,현재 / Current,206.98459863273106,25
+교외 포함 / With outside stores,현재 / Current,214.92433907192208,26
+교외 포함 / With outside stores,현재 / Current,249.3221306975913,27
+교외 포함 / With outside stores,현재 / Current,259.8844890399877,28
+교외 포함 / With outside stores,최적 / Optimal,0.0,4
+교외 포함 / With outside stores,최적 / Optimal,62.118702689413205,5
+교외 포함 / With outside stores,최적 / Optimal,66.08824183928797,6
+교외 포함 / With outside stores,최적 / Optimal,68.99022455990225,7
+교외 포함 / With outside stores,최적 / Optimal,69.71920281759364,8
+교외 포함 / With outside stores,최적 / Optimal,72.61811470129368,9
+교외 포함 / With outside stores,최적 / Optimal,80.30071474434371,10
+교외 포함 / With outside stores,최적 / Optimal,84.66820041235475,11
+교외 포함 / With outside stores,최적 / Optimal,102.3603232628803,12
+교외 포함 / With outside stores,최적 / Optimal,104.9475467963714,13
+교외 포함 / With outside stores,최적 / Optimal,107.57516572190667,14
+교외 포함 / With outside stores,최적 / Optimal,111.26928016920792,15
+교외 포함 / With outside stores,최적 / Optimal,128.47303834430798,16
+교외 포함 / With outside stores,최적 / Optimal,128.94362481683646,17
+교외 포함 / With outside stores,최적 / Optimal,128.9487426632938,18
+교외 포함 / With outside stores,최적 / Optimal,132.1604190318225,19
+교외 포함 / With outside stores,최적 / Optimal,144.41597050710544,20
+교외 포함 / With outside stores,최적 / Optimal,153.3186385424608,21
+교외 포함 / With outside stores,최적 / Optimal,174.4362334465579,22
+교외 포함 / With outside stores,최적 / Optimal,180.07141551773123,23
+교외 포함 / With outside stores,최적 / Optimal,180.25847663657123,24
+교외 포함 / With outside stores,최적 / Optimal,193.08275889734293,25
+교외 포함 / With outside stores,최적 / Optimal,197.98285886041916,26
+교외 포함 / With outside stores,최적 / Optimal,206.98459863273106,27
+교외 포함 / With outside stores,최적 / Optimal,214.92433907192208,28
