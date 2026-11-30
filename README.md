@@ -76,6 +76,8 @@ For example, the off-campus CU is **197.4 m** from 프론티어관 by centroid d
 # 캠퍼스 편의점 웹 지도 사용 설명서  
 Campus Store Map User Guide
 
+file is in docs folder.
+
 이 지도에서는 서울과학기술대학교의 **편의점 배치에 따라 어느 건물이 커버되는지** 비교하고, **각 건물 출입구에서 편의점까지의 최단 보행 경로**를 확인할 수 있습니다. 웹 브라우저에서 열면 되며 QGIS를 설치할 필요가 없습니다.
 
 Use this map to compare **which SeoulTech buildings are served by different store layouts** and trace **the shortest walking route from a building entrance to a store**. Open the map in a web browser. No QGIS installation is required.
